@@ -9,7 +9,7 @@ def bill(cart, delivery=False):
     total = 0
     for flower, count in cart.items():
         total += PRICES[flower] * count
-    if delivery and total <= 500:
+    if delivery and total < 500:
         total += DELIVERY
     return total
 
