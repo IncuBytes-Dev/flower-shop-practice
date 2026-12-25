@@ -1,6 +1,6 @@
 """A small flower shop. Practice code, all prices are invented."""
 
-PRICES = {"rose": 45, "lily": 60, "jasmine": 30}
+PRICES = {"rose": 45, "lily": 60, "jasmine": 35}
 
 
 def bill(cart):
