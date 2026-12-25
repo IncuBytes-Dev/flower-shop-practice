@@ -1,6 +1,6 @@
 """A small flower shop. Practice code, all prices are invented."""
 
-PRICES = {"rose": 45, "lily": 60, "jasmine": 35 "lotus": 50}
+PRICES = {"rose": 45, "lily": 60, "jasmine": 35, "lotus": 50}
 DELIVERY = 40
 
 
